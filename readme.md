@@ -1,4 +1,4 @@
-# JP | Personal Portfolio Website
+# J.Prem Sai | Personal Portfolio Website
 
 A modern, fully responsive personal portfolio website developed from scratch using pure HTML5 and CSS3. This project showcases my skills, projects, and contact information while following web development standards, accessibility practices, and responsive design principles.
 
@@ -52,14 +52,13 @@ All styling is implemented using an external CSS stylesheet with CSS custom prop
 - Responsive Web Design
 
 ## 📂 Project Structure
-Personal-Portfolio/
+personal-portfolio/
 │
 ├── index.html
 ├── style.css
 ├── assets/
 └── README.md
 
-
 ## 👨‍💻 Author
 
-Designed and built by J Prem Sai
+Designed and built by J.Prem Sai
